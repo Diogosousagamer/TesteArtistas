@@ -23,8 +23,8 @@ public class Conexao {
 			
 			// Url de acesso ao banco
 			String url = "jdbc:postgresql://localhost:5432/dsgfm?currentSchema=public";
-			String usuario = "postgres";
-			String senha = "gamerben10";
+			String usuario = "seu_usuario";
+			String senha = "sua_senha";
 			
 			// Estabelece a conexao
 			conexao = DriverManager.getConnection(url, 
