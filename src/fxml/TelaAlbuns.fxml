@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AlbunsController">
+   <children>
+      <TableView fx:id="tabelaAlbuns" layoutX="23.0" layoutY="26.0" prefHeight="200.0" prefWidth="357.0">
+        <columns>
+          <TableColumn fx:id="clmTitulo" prefWidth="182.0" text="Título" />
+          <TableColumn fx:id="clmLancamento" prefWidth="100.0" text="Lançamento" />
+            <TableColumn fx:id="clmFaixas" minWidth="6.0" prefWidth="74.0" text="Nº Faixas" />
+        </columns>
+      </TableView>
+      <AnchorPane fx:id="painelDados" layoutX="109.0" layoutY="274.0" prefHeight="99.0" prefWidth="191.0" visible="false">
+         <children>
+            <Label fx:id="lblTitulo" text="Titulo:">
+               <font>
+                  <Font name="Comic Sans MS" size="15.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblLancamento" layoutY="30.0" text="Lançamento:">
+               <font>
+                  <Font name="Comic Sans MS" size="15.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblFaixas" layoutY="63.0" text="Nº Faixas:">
+               <font>
+                  <Font name="Comic Sans MS" size="15.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <Button fx:id="btnNovoAlbum" layoutX="449.0" layoutY="34.0" mnemonicParsing="false" onAction="#cadastrarAlbum" text="Novo Álbum">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button fx:id="btnPDF" layoutX="449.0" layoutY="330.0" mnemonicParsing="false" onAction="#gerarPDF" prefHeight="25.0" prefWidth="83.0" text="Gerar PDF" />
+   </children>
+</AnchorPane>

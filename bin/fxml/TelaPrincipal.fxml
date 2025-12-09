@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PrincipalController">
+   <children>
+      <TableView fx:id="tabelaArtistas" layoutX="30.0" layoutY="34.0" prefHeight="282.0" prefWidth="258.0">
+        <columns>
+          <TableColumn fx:id="clmId" prefWidth="75.0" text="ID" />
+          <TableColumn fx:id="clmNome" prefWidth="183.0" text="Nome" />
+        </columns>
+      </TableView>
+      <AnchorPane fx:id="painelDados" layoutX="366.0" layoutY="62.0" prefHeight="113.0" prefWidth="200.0" visible="false">
+         <children>
+            <Label fx:id="lblId" layoutY="19.0" prefHeight="21.0" prefWidth="182.0" text="ID:">
+               <font>
+                  <Font name="Comic Sans MS" size="15.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblNome" layoutX="3.0" layoutY="41.0" prefHeight="30.0" prefWidth="194.0" text="Nome:">
+               <font>
+                  <Font name="Comic Sans MS" size="15.0" />
+               </font>
+            </Label>
+            <Button fx:id="btnAlbuns" layoutX="47.0" layoutY="74.0" mnemonicParsing="false" onAction="#exibirAlbuns" text="Visualizar Álbuns">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </AnchorPane>
+      <Button fx:id="btnCadastrar" layoutX="413.0" layoutY="200.0" mnemonicParsing="false" onAction="#cadastrar" prefHeight="25.0" prefWidth="104.0" text="Cadastrar Artista">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button fx:id="btnRemover" layoutX="415.0" layoutY="240.0" mnemonicParsing="false" onAction="#remover" prefHeight="25.0" prefWidth="104.0" text="Remover Artista">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button fx:id="btnModificar" layoutX="414.0" layoutY="279.0" mnemonicParsing="false" onAction="#modificar" prefHeight="25.0" prefWidth="104.0" text="Modificar Artista">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button fx:id="btnPDF" layoutX="414.0" layoutY="316.0" mnemonicParsing="false" onAction="#gerarPDF" prefHeight="25.0" prefWidth="106.0" text="Gerar PDF">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+   </children>
+</AnchorPane>
